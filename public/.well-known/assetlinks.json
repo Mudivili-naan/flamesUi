@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.netlify.flamesui.twa",
+        "sha256_cert_fingerprints": ["D0:5A:90:84:19:B9:82:12:22:8C:C4:C4:E6:0F:B5:22:F0:5A:F2:D4:B0:E9:C9:D1:35:60:A3:B0:A2:E9:3A:A8"]
+      }
+    }]
